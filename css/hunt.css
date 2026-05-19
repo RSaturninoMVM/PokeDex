@@ -51,7 +51,6 @@ header {
     width: auto;
     height: 865px;
     border: 1px solid black;
-    margin-left: 67%;
 }
 
 .mapa-caza {
@@ -83,4 +82,9 @@ header {
 .mapa {
     display: flex;
     justify-content: center;
+}
+
+.info-mapa {
+    margin-left: 9%;
+    margin-right: 2%;
 }
